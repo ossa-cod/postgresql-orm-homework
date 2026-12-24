@@ -1,0 +1,9 @@
+[project]
+name = "postgresql-orm-homework"
+version = "0.1.0"
+description = "Book publishers and sales ORM homework"
+requires-python = ">=3.10"
+dependencies = [
+    "sqlalchemy>=2.0,<3",
+    "psycopg2-binary>=2.9,<3",
+]
